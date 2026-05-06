@@ -1,0 +1,5 @@
+# FPSGuard Peak as a real VST plugin.
+# In Equalizer APO Configuration Editor you can also add it via:
+# + -> Plugins -> VST plugin -> Browse -> F:\GitHub\fpsguard-vst\dist\FPSGuardPeak.dll
+
+VSTPlugin: "F:\GitHub\fpsguard-vst\dist\FPSGuardPeak.dll"

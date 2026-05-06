@@ -1,0 +1,5 @@
+LIBRARY FPSGuardPeak.dll
+
+EXPORTS
+VSTPluginMain
+main
